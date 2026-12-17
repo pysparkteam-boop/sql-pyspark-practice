@@ -1,0 +1,12 @@
+{
+  "payroll": [
+    {
+      "name": "employee_id",
+      "type": "int"
+    },
+    {
+      "name": "salary",
+      "type": "int"
+    }
+  ]
+}

@@ -205,5 +205,68 @@
   "topic": "Window functions (LAG) + percentages",
   "url": "https://pyspark.in/challenges/month-over-month-growth-percentage/",
   "twin": "https://pyspark.in/challenges/month-over-month-growth-percentage-pyspark/"
+ },
+ {
+  "n": 24,
+  "folder": "24-route-payroll",
+  "title": "Reconcile Two Payroll Exports",
+  "level": "Easy",
+  "topic": "NULL handling",
+  "url": "https://pyspark.in/challenges/filter-rows-with-a-condition/?utm_source=github&utm_medium=referral&utm_campaign=practice30&utm_content=route-payroll",
+  "twin": null
+ },
+ {
+  "n": 25,
+  "folder": "25-active-months",
+  "title": "Count Active Readers Across New Year",
+  "level": "Easy",
+  "topic": "Distinct counts",
+  "url": "https://pyspark.in/challenges/monthly-active-users-count/?utm_source=github&utm_medium=referral&utm_campaign=practice30&utm_content=active-months",
+  "twin": null
+ },
+ {
+  "n": 26,
+  "folder": "26-first-delivery",
+  "title": "Find the First Successful Delivery",
+  "level": "Easy",
+  "topic": "Filter before aggregation",
+  "url": "https://pyspark.in/challenges/first-order-date-per-customer/?utm_source=github&utm_medium=referral&utm_campaign=practice30&utm_content=first-delivery",
+  "twin": null
+ },
+ {
+  "n": 27,
+  "folder": "27-net-settlement",
+  "title": "Reconcile Store Refunds",
+  "level": "Easy",
+  "topic": "Signed aggregation",
+  "url": "https://pyspark.in/challenges/total-sales-amount-by-each-customer/?utm_source=github&utm_medium=referral&utm_campaign=practice30&utm_content=net-settlement",
+  "twin": null
+ },
+ {
+  "n": 28,
+  "folder": "28-sensor-jumps",
+  "title": "Detect Sudden Sensor Changes",
+  "level": "Medium",
+  "topic": "LAG over sparse sequences",
+  "url": "https://pyspark.in/challenges/?utm_source=github&utm_medium=referral&utm_campaign=practice30&utm_content=sensor-jumps",
+  "twin": null
+ },
+ {
+  "n": 29,
+  "folder": "29-catalog-gaps",
+  "title": "Quarantine Unknown Product Codes",
+  "level": "Medium",
+  "topic": "Anti join",
+  "url": "https://pyspark.in/challenges/customers-who-never-placed-an-order/?utm_source=github&utm_medium=referral&utm_campaign=practice30&utm_content=catalog-gaps",
+  "twin": null
+ },
+ {
+  "n": 30,
+  "folder": "30-daily-dispatch",
+  "title": "Rebuild Daily Dispatch Snapshots",
+  "level": "Medium",
+  "topic": "Window ordering and ties",
+  "url": "https://pyspark.in/challenges/?utm_source=github&utm_medium=referral&utm_campaign=practice30&utm_content=daily-dispatch",
+  "twin": null
  }
 ]

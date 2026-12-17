@@ -1,0 +1,16 @@
+{
+  "samples": [
+    {
+      "name": "sensor",
+      "type": "string"
+    },
+    {
+      "name": "seq",
+      "type": "int"
+    },
+    {
+      "name": "reading",
+      "type": "int"
+    }
+  ]
+}

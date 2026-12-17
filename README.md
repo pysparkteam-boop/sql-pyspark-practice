@@ -1,6 +1,6 @@
 # SQL + PySpark Practice Pack
 
-23 practice problems that you can solve in **SQL and in PySpark** on your own laptop, with sample data, expected outputs, reference solutions and an answer checker. They are written for data engineering and analytics interview preparation, and to help people moving from SQL to Spark see how the same idea looks in both.
+30 practice problems that you can solve in **SQL and in PySpark** on your own laptop, with sample data, expected outputs, reference solutions and an answer checker. They are written for data engineering and analytics interview preparation, and to help people moving from SQL to Spark see how the same idea looks in both.
 
 - Every problem ships with CSV data, a schema, the expected output, and a reference solution in SQL and in PySpark.
 - `run.py` checks your answer against the expected output. SQL runs on [DuckDB](https://duckdb.org); PySpark runs on a local Spark session. There is no server, account or network call.
@@ -88,6 +88,13 @@ Rows are compared as a set (order is not graded), numbers are compared to 2 deci
 | 21 | [Remove Duplicate Customer Records](problems/21-remove-duplicate-customers/) | Medium | Deduplication | [SQL](https://pyspark.in/challenges/remove-duplicate-customer-records/) · [PySpark](https://pyspark.in/challenges/remove-duplicate-customer-records-pyspark/) |
 | 22 | [Quarterly Sales Pivot by Product](problems/22-quarterly-pivot/) | Medium | Pivoting (CASE WHEN / pivot) | [SQL](https://pyspark.in/challenges/quarterly-sales-pivot-by-product/) |
 | 23 | [Month-over-Month Growth Percentage](problems/23-month-over-month-growth/) | Medium | Window functions (LAG) + percentages | [SQL](https://pyspark.in/challenges/month-over-month-growth-percentage/) · [PySpark](https://pyspark.in/challenges/month-over-month-growth-percentage-pyspark/) |
+| 24 | [Reconcile Two Payroll Exports](problems/24-route-payroll/) | Easy | NULL handling | [Related practice](https://pyspark.in/challenges/filter-rows-with-a-condition/?utm_source=github&utm_medium=referral&utm_campaign=practice30&utm_content=route-payroll) |
+| 25 | [Count Active Readers Across New Year](problems/25-active-months/) | Easy | Distinct counts | [Related practice](https://pyspark.in/challenges/monthly-active-users-count/?utm_source=github&utm_medium=referral&utm_campaign=practice30&utm_content=active-months) |
+| 26 | [Find the First Successful Delivery](problems/26-first-delivery/) | Easy | Filter before aggregation | [Related practice](https://pyspark.in/challenges/first-order-date-per-customer/?utm_source=github&utm_medium=referral&utm_campaign=practice30&utm_content=first-delivery) |
+| 27 | [Reconcile Store Refunds](problems/27-net-settlement/) | Easy | Signed aggregation | [Related practice](https://pyspark.in/challenges/total-sales-amount-by-each-customer/?utm_source=github&utm_medium=referral&utm_campaign=practice30&utm_content=net-settlement) |
+| 28 | [Detect Sudden Sensor Changes](problems/28-sensor-jumps/) | Medium | LAG over sparse sequences | [Related practice](https://pyspark.in/challenges/?utm_source=github&utm_medium=referral&utm_campaign=practice30&utm_content=sensor-jumps) |
+| 29 | [Quarantine Unknown Product Codes](problems/29-catalog-gaps/) | Medium | Anti join | [Related practice](https://pyspark.in/challenges/customers-who-never-placed-an-order/?utm_source=github&utm_medium=referral&utm_campaign=practice30&utm_content=catalog-gaps) |
+| 30 | [Rebuild Daily Dispatch Snapshots](problems/30-daily-dispatch/) | Medium | Window ordering and ties | [Related practice](https://pyspark.in/challenges/?utm_source=github&utm_medium=referral&utm_campaign=practice30&utm_content=daily-dispatch) |
 
 ## Dialect notes
 

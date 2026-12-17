@@ -1,0 +1,20 @@
+{
+  "events": [
+    {
+      "name": "shipment_id",
+      "type": "int"
+    },
+    {
+      "name": "event_id",
+      "type": "int"
+    },
+    {
+      "name": "at_utc",
+      "type": "timestamp"
+    },
+    {
+      "name": "status",
+      "type": "string"
+    }
+  ]
+}

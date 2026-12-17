@@ -1,0 +1,16 @@
+{
+  "attempts": [
+    {
+      "name": "parcel_id",
+      "type": "int"
+    },
+    {
+      "name": "attempted",
+      "type": "date"
+    },
+    {
+      "name": "status",
+      "type": "string"
+    }
+  ]
+}

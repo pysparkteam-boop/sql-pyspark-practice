@@ -1,0 +1,12 @@
+{
+  "logins": [
+    {
+      "name": "reader",
+      "type": "string"
+    },
+    {
+      "name": "login_day",
+      "type": "date"
+    }
+  ]
+}

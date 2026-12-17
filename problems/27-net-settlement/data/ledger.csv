@@ -1,0 +1,7 @@
+entry_id,store_id,kind,cents
+1,1,SALE,400
+2,2,REFUND,200
+3,1,SALE,400
+4,3,SALE,90
+5,3,REFUND,90
+6,1,REFUND,100

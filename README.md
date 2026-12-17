@@ -45,6 +45,7 @@ Prefer not to set up Python and Java? The same problems, and many more, run in t
 - [SQL vs PySpark side by side](https://pyspark.in/learn/sql-vs-pyspark/): the guide this pack accompanies.
 - [Online PySpark compiler](https://pyspark.in/pyspark-compiler/): run PySpark without installing anything (free Google sign-in).
 - [Free SQL online compiler](https://pyspark.in/sql-online-compiler/): MySQL 8 in the browser with sample tables, no sign-up.
+- [Follow daily SQL & PySpark challenges on WhatsApp](https://whatsapp.com/channel/0029Vb9UH4cHgZWgqQf0Ha0a)
 
 ## Solve a problem
 
